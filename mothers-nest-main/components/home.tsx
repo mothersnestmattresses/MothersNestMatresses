@@ -10,7 +10,29 @@ import {
   Navigation,
 } from "lucide-react";
 import { mattresses } from "@/lib/content";
-
+import InstagramFeed from "./InstagramFeed";
+const instagramPosts = [
+  {
+    url: "https://www.instagram.com/reel/DhDH2XLh5Pw/",
+    title: "A little more comfort",
+  },
+  {
+    url: "https://www.instagram.com/reel/DhCqRnDtKLL/",
+    title: "Inside Mothers Nest",
+  },
+  {
+    url: "https://www.instagram.com/reel/Dg2PKO-sMYL/",
+    title: "Discover our world",
+  },
+  {
+    url: "https://www.instagram.com/p/DgZpl0SE3LA/",
+    title: "Everyday inspiration",
+  },
+  {
+    url: "https://www.instagram.com/reel/Df_giLPzgKy/",
+    title: "Made for your home",
+  },
+];
 const ArrowLink = ({
   href,
   children,
@@ -376,6 +398,7 @@ export function Home() {
           </div>
         </div>
       </section>
+      <InstagramFeed posts={instagramPosts} />
     </main>
   );
 }

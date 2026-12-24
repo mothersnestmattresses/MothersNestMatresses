@@ -20,7 +20,7 @@ h1 i,h2 i,h3 i { font-weight:400; }
 .brand-wordmark strong em { color:var(--gold); font-style:normal; }
 .brand-wordmark small { font-size:7px; margin-top:5px; font-weight:700; }
 .desktop-nav { display:flex; align-items:center; justify-content:center; gap:clamp(16px,2vw,32px); flex:1; }
-.desktop-nav a { font-size:10px; font-weight:600; white-space:nowrap; transition:color .2s; }
+.desktop-nav a { font-size:14px; font-weight:900; white-space:nowrap; transition:color .2s; }
 .desktop-nav a:hover,.text-link:hover { color:var(--gold); }
 .header-cta { display:flex; align-items:center; justify-content:center; gap:18px; border:1px solid var(--navy); padding:14px 19px; font-size:9px; letter-spacing:.12em; font-weight:700; white-space:nowrap; transition:.2s; }
 .header-cta:hover { background:var(--navy); color:var(--white); }
@@ -97,6 +97,12 @@ h1 i,h2 i,h3 i { font-weight:400; }
 .final-cta>p:not(.eyebrow) { margin-bottom:28px; }
 .final-cta>div { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; }
 .footer { background:#0c1a31; color:var(--white); padding:80px 8.3% 24px; }
+.whatsapp-float { position:fixed; right:24px; bottom:24px; z-index:100; display:grid; place-items:center; width:60px; height:60px; border-radius:50%; background:#25d366; color:#fff; box-shadow:0 5px 18px #10234445; animation:whatsapp-bounce 2.2s ease-in-out infinite; transition:transform .2s ease, box-shadow .2s ease; }
+.whatsapp-float svg { width:34px; height:34px; fill:currentColor; }
+.whatsapp-float:hover { transform:translateY(-4px) scale(1.05); box-shadow:0 9px 24px #10234455; }
+.whatsapp-float:focus-visible { outline:3px solid #102344; outline-offset:4px; }
+@keyframes whatsapp-bounce { 0%, 100% { transform:translateY(0); } 50% { transform:translateY(-7px); } }
+@media (max-width:480px) { .whatsapp-float { right:16px; bottom:16px; width:56px; height:56px; } }
 .footer-top { display:grid; grid-template-columns:1fr 1.6fr; gap:10%; max-width:1440px; margin:auto; padding-bottom:75px; }
 .footer-top h2 { font-size:50px; margin:20px 0; }
 .footer-top>div>p:not(.eyebrow) { color:#d4d7db; max-width:310px; }
