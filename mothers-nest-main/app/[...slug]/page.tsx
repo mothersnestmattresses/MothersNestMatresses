@@ -55,11 +55,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return page
     ? {
-        title: `${page.title} | Mothers Nest Mattresses`,
-        description: `${page.intro} ${page.body}`,
+        title: `${page.title.replace(/[.!?]+$/, '')} | Mothers Nest Karimnagar`,
+        description: `${page.intro} ${page.body}`.slice(0, 155),
+        alternates: { canonical: `/${slug.join("/")}` },
+        robots: { index: true, follow: true },
         openGraph: {
-          title: `${page.title} | Mothers Nest Mattresses`,
-          description: page.intro,
+          title: `${page.title.replace(/[.!?]+$/, '')} | Mothers Nest Mattresses`,
+          description: `${page.intro} ${page.body}`.slice(0, 200),
+          url: `https://mothersnestmattresses.com/${slug.join("/")}`,
+          siteName: "Mothers Nest Mattresses",
+          locale: "en_IN",
           images: [page.image],
         },
       }
@@ -271,6 +276,28 @@ export default async function DetailPage({ params }: Props) {
       </section>
 
       {/* 04 — EXPLORE COLLECTION */}
+      <section className="mx-auto max-w-5xl px-6 py-16 md:px-12 md:py-20">
+        <h2 className="mb-5 text-3xl font-light leading-tight md:text-4xl">
+          {page.eyebrow === "THE MATTRESS COLLECTION"
+            ? "Explore mattress options at our Karimnagar showroom"
+            : page.eyebrow === "THE SOFA COLLECTION"
+              ? "Find a sofa for your home in Karimnagar"
+              : page.eyebrow === "FURNITURE"
+                ? "Furniture for everyday living"
+                : page.eyebrow === "CUSTOM MANUFACTURING"
+                  ? "Plan a sofa around your room"
+                  : page.eyebrow === "THE BUYING GUIDE"
+                    ? "What to consider before choosing a mattress"
+                    : "Discover comfort at Mothers Nest Karimnagar"}
+        </h2>
+        <p className="max-w-4xl text-sm leading-8 text-[#77766d] md:text-base">{page.body}</p>
+        {path === "blog" && <Link href="/mattress-buying-guide" className="mt-6 inline-flex border-b border-[#a48655] pb-1 text-sm">Read the mattress buying guide <ArrowUpRight size={16} className="ml-2" /></Link>}
+        <div className="mt-7 flex flex-wrap gap-5 text-sm">
+          <a href="tel:+917799219666" data-conversion="phone" className="border-b border-[#a48655] pb-1">Call +91 77992 19666</a>
+          <a href="https://wa.me/917799219666" data-conversion="whatsapp" target="_blank" rel="noreferrer" className="border-b border-[#a48655] pb-1">Ask about availability on WhatsApp</a>
+        </div>
+      </section>
+
       {showCollection && (
         <section className="mx-auto max-w-7xl px-6 py-24 md:px-12 md:py-32">
           <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
@@ -312,7 +339,7 @@ export default async function DetailPage({ params }: Props) {
                           ? "/images/furniture.png"
                           : "/images/sofa-room.png"
                     }
-                    alt={item.title}
+                    alt={`${item.title} at Mothers Nest Karimnagar`}
                     fill
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover transition duration-700 group-hover:scale-105"
@@ -635,12 +662,6 @@ export default async function DetailPage({ params }: Props) {
                     className="block hover:text-[#a48655]"
                   >
                     +91 77992 19666
-                  </a>
-                  <a
-                    href="tel:+917799218666"
-                    className="block hover:text-[#a48655]"
-                  >
-                    +91 77992 18666
                   </a>
                 </div>
               </div>

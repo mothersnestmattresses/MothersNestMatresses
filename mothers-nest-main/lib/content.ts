@@ -65,35 +65,35 @@ export const pages: Record<string, PageInfo> = {
   },
 
   'mattresses': {
-    title: 'Your kind of comfort.',
+    title: 'Mattresses in Karimnagar, chosen for your comfort.',
     eyebrow: 'THE MATTRESS COLLECTION',
     intro: 'Better days begin with better nights.',
     image: '/images/bedroom-hero.png',
-    body: 'Every sleeper is different. Explore a considered range of mattress types and find the feel that is right for you.'
+    body: 'Looking for a mattress shop near you in Karimnagar? Visit Mothers Nest Mattresses in Kithirampur to explore orthopedic, memory foam, latex, spring, HR foam, coir and bonded foam mattresses. Compare available feels and sizes with our team, then choose what suits your bed and preferences. Call ahead to confirm current models and availability.'
   },
 
   'sofas-furniture': {
-    title: 'Made for living beautifully.',
+    title: 'Sofas & furniture in Karimnagar.',
     eyebrow: 'SOFAS & FURNITURE',
     intro: 'Spaces that bring people together.',
     image: '/images/sofa-room.png',
-    body: 'From relaxed evenings to celebrations with loved ones, find a sofa that feels at home in your home.'
+    body: 'Visit the Mothers Nest sofa showroom in Karimnagar to explore sofas and home furniture. Ask our showroom team about current designs, dimensions, upholstery and availability. For a sofa planned around your room, visit our custom manufacturing page to start an enquiry.'
   },
 
   'furniture': {
-    title: 'The details that feel like home.',
+    title: 'Home furniture showroom in Karimnagar.',
     eyebrow: 'FURNITURE',
     intro: 'Considered pieces for the spaces you love.',
     image: '/images/furniture.png',
-    body: 'Explore furniture ideas that bring comfort and character to everyday life. Ask our team about the current selection.'
+    body: 'Looking for furniture in Karimnagar? Visit Mothers Nest Mattresses at Kithirampur to ask about the home furniture currently available. Our team can help you review pieces for your space and confirm dimensions, materials and availability before you decide.'
   },
 
   'custom-manufacturing': {
-    title: 'Made around your space.',
+    title: 'Custom sofas in Karimnagar, made for your space.',
     eyebrow: 'CUSTOM MANUFACTURING',
     intro: 'Crafted around your vision.',
     image: '/images/craftsmanship.png',
-    body: 'Your home is unique. Talk to us about your space, preferred dimensions, fabric and style to explore a custom sofa made for you.',
+    body: 'Planning a custom sofa in Karimnagar? Share your room measurements, preferred layout, upholstery and style with the Mothers Nest team. We will discuss what can be made and confirm the available options, timelines and terms directly with you.',
     features: ['Share your ideas', 'Discuss dimensions and materials', 'Create a sofa for your space']
   },
 
@@ -122,12 +122,21 @@ export const pages: Record<string, PageInfo> = {
   },
 
   'mattress-buying-guide': {
-    title: 'Find your perfect feel.',
+    title: 'Mattress buying guide: find a comfortable fit.',
     eyebrow: 'THE BUYING GUIDE',
     intro: 'A little guidance for a lot more comfort.',
     image: '/images/mattress-detail.png',
-    body: 'Start with how you sleep and the feel you prefer. Consider the size of your bed, your preferred firmness and the material that feels most comfortable to you. Visit us to try the options in person.',
+    body: 'Start with how you sleep and the feel you prefer. Measure your bed, consider whether you like a firmer or more cushioning surface, and compare materials such as foam, latex, spring and coir. Ask about construction, care, warranty and delivery terms for each model. Visit the Mothers Nest showroom in Karimnagar to discuss available options in person.',
     features: ['Consider your sleeping position', 'Choose your preferred feel', 'Measure your bed', 'Try before you decide']
+  },
+
+  'blog': {
+    title: 'Sleep and home comfort guides.',
+    eyebrow: 'THE MOTHERS NEST JOURNAL',
+    intro: 'Practical ideas for choosing comfort with care.',
+    image: '/images/lifestyle.png',
+    body: 'Read our mattress buying guide for practical starting points on mattress feel, size and materials. For advice about a particular model or current showroom availability, speak with our Karimnagar team.',
+    features: ['Mattress buying guide: compare feel, size and materials']
   },
 
   'faq': {
