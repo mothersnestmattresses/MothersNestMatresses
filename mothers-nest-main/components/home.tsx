@@ -65,9 +65,9 @@ export function Home() {
             <span /> A MORE BEAUTIFUL WAY TO REST
           </p>
           <h1>
-            THE ART OF
+            MATTRESSES IN
             <br />
-            <i>better sleep.</i>
+            <i>Karimnagar.</i>
           </h1>
           <p className="hero-copy">
             Discover comfort thoughtfully designed
@@ -133,7 +133,7 @@ export function Home() {
           <div>
             <p className="eyebrow">REST, REIMAGINED</p>
             <h2>
-              A better night begins <i>here.</i>
+              Mattresses for <i>better nights.</i>
             </h2>
           </div>
           <div>
@@ -188,9 +188,9 @@ export function Home() {
         <div className="sofa-content">
           <p className="eyebrow light-gold">THE ART OF LIVING</p>
           <h2>
-            Spaces that bring
+            Sofas and furniture for
             <br />
-            <i>people together.</i>
+            <i>Karimnagar homes.</i>
           </h2>
           <p>
             Made for slow mornings, long conversations and all the moments in
@@ -317,7 +317,7 @@ export function Home() {
         {/* LEFT: LOCATION MAP */}
         <div className="mn-location">
           <p className="mn-eyebrow">FIND YOUR WAY TO COMFORT</p>
-          <h2>Visit Our Showroom</h2>
+          <h2>Mattress showroom in Karimnagar</h2>
 
           <p className="mn-location-subtitle">
             <MapPin size={15} />
@@ -377,7 +377,7 @@ export function Home() {
                 rel="noreferrer"
                 className="mn-address-link"
               >
-                # 8-6-298, Kithirampur, Karimnagar, Telangana 505001
+                8-6-298, Kithirampur, Karimnagar, Telangana 505001
                 <span className="mn-view-link">
                   VIEW LOCATION <ArrowUpRight size={14} />
                 </span>

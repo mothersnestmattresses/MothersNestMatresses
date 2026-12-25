@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowUpRight,
   BedDouble,
@@ -31,6 +31,20 @@ const links = [
 ];
 export function Header() {
   const [open, setOpen] = useState(false);
+  useEffect(() => {
+    const track = (event: MouseEvent) => {
+      const target = (event.target as HTMLElement | null)?.closest("a[href]") as HTMLAnchorElement | null;
+      if (!target) return;
+      const href = target.href;
+      const eventName = href.startsWith("tel:") ? "phone_call_click"
+        : href.includes("wa.me") ? "whatsapp_click"
+          : href.includes("maps.app.goo.gl") || href.includes("google.com/maps") || href.includes("share.google") ? "showroom_directions_click"
+            : null;
+      if (eventName && typeof window.gtag === "function") window.gtag("event", eventName, { link_url: href });
+    };
+    document.addEventListener("click", track);
+    return () => document.removeEventListener("click", track);
+  }, []);
   return (
     <>
       <div className="announcement">
@@ -177,7 +191,7 @@ export function Footer() {
             >
               <MapPin size={17} />
               <p>
-                # 8-6-298, Kithirampur,
+                8-6-298, Kithirampur,
                 <br />
                 Karimnagar, Telangana 505001
               </p>
@@ -185,9 +199,6 @@ export function Footer() {
 
             <a href="tel:+917799219666">
               <Phone size={16} /> +91 77992 19666
-            </a>
-            <a href="tel:+917799218666">
-              <Phone size={16} /> +91 77992 18666
             </a>
             <a href="mailto:info@mothersnest.com">
               <Mail size={16} /> info@mothersnest.com
